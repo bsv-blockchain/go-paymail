@@ -1,5 +1,5 @@
-github.com/bsv-blockchain/go-sdk v1.7.8 h1:iRA9hPXIRxlSD4eTdAwgEZ7DONFMJQRJXsjuY4r62+Y=
-github.com/bsv-blockchain/go-sdk v1.7.8/go.mod h1:amCXCLXrvTHVVMGNKKmCx6xa2NA2aa39RyhQylj8Jko=
+github.com/bsv-blockchain/go-sdk v1.7.9 h1:WD2ifFpgUc75AaV0VfzdV9S227dCsIwoEynYLf+Fw0w=
+github.com/bsv-blockchain/go-sdk v1.7.9/go.mod h1:Rptxx2R6x0ialh11BdoD2Y7jAdS85GsaWh/DxkeY0co=
 github.com/bytedance/gopkg v0.1.4 h1:oZnQwnX82KAIWb7033bEwtxvTqXcYMxDBaQxo5JJHWM=
 github.com/bytedance/gopkg v0.1.4/go.mod h1:v1zWfPm21Fb+OsyXN2VAHdL6TBb2L88anLQgdyje6R4=
 github.com/bytedance/sonic v1.15.5 h1:gKWTBfYCIQpQHZ7LpwGf9Gj3N88ZN0G/GaB3EQhiGXE=
@@ -61,8 +61,8 @@ github.com/modern-go/concurrent v0.0.0-20180306012644-bacd9c7ef1dd h1:TRLaZ9cD/w
 github.com/modern-go/concurrent v0.0.0-20180306012644-bacd9c7ef1dd/go.mod h1:6dJC0mAP4ikYIbvyc7fijjWJddQyLn8Ig3JB5CqoB9Q=
 github.com/modern-go/reflect2 v1.0.2 h1:xBagoLtFs94CBntxluKeaWgTMpvLxC4ur3nMaC9Gz0M=
 github.com/modern-go/reflect2 v1.0.2/go.mod h1:yWuevngMOJpCy52FWWMvUC8ws7m/LJsjYzDa0/r8luk=
-github.com/mrz1836/go-whatsonchain v1.3.1 h1:XPk44Du+MmhxpqEyvVrenIraD+HvT72OuD+GDv1r8F0=
-github.com/mrz1836/go-whatsonchain v1.3.1/go.mod h1:SAMQltVzWjjBSSIM9KBoLRTFuv9fIrejyEUK95qPDZI=
+github.com/mrz1836/go-whatsonchain v1.4.0 h1:dUIQB8F8gwim8fUjdjdq6eSJ/ii0XAFVG32KEEyIUMc=
+github.com/mrz1836/go-whatsonchain v1.4.0/go.mod h1:SAMQltVzWjjBSSIM9KBoLRTFuv9fIrejyEUK95qPDZI=
 github.com/pelletier/go-toml/v2 v2.4.3 h1:GTRvJQutkOSftxIFD5xw9aepkYNuPWmVJpffdDPYVpY=
 github.com/pelletier/go-toml/v2 v2.4.3/go.mod h1:2gIqNv+qfxSVS7cM2xJQKtLSTLUE9V8t9Stt+h56mCY=
 github.com/pkg/errors v0.9.1 h1:FEBLx1zS214owpjy7qsBeixbURkuhQAwrK5UwLGTwt4=
