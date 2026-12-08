@@ -3,11 +3,11 @@ module github.com/bsv-blockchain/go-paymail
 go 1.26.0
 
 require (
-	github.com/bsv-blockchain/go-sdk v1.7.9
+	github.com/bsv-blockchain/go-sdk v1.7.11
 	github.com/gin-gonic/gin v1.12.0
 	github.com/go-resty/resty/v2 v2.17.2
 	github.com/jarcoal/httpmock v1.4.2
-	github.com/miekg/dns v1.1.73
+	github.com/miekg/dns v1.1.74
 	github.com/rs/zerolog v1.35.1
 	github.com/stretchr/testify v1.12.1
 	go.elastic.co/ecszerolog v0.2.0
